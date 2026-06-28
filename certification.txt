@@ -1,0 +1,24 @@
+---------------------------------------------------
+Here are the ownership and the certification details
+of the weather app 1.0
+---------------------------------------------------
+
+app_name - 						weather app
+app_alias - 					weatherapp
+app_author_name - 				My Company
+app_author_organizational - 	My Company
+app_author_organization - 		My Company
+app_author_locality - 			My Company
+app_author_state - 				Colorado
+app_author_country - 			United States of America
+app_password - 					BdwnTdjAFeZc
+app_versionName - 				versionName "1.0"
+app_versionCode - 				100
+
+---------------------------------------------------
+The certification was created by WebIntoApp.com at
+the Sunday 28th of June 2026 05:04:15 AM
+
+https://webintoapp.com
+---------------------------------------------------
+
